@@ -1,0 +1,52 @@
+[
+    {
+        "scene": 1,
+        "title": "Why Does Ice Float?",
+        "duration_seconds": 10,
+        "visual": "Two containers side by side: one filled with liquid water at room temperature, and another with ice cubes floating in liquid water.",
+        "image_prompt": "room temperature container of liquid water, ice cubes floating on top",
+        "animation": "",
+        "narration": "Imagine you have a container full of regular old water. Now let's add some ice cubes to it!",
+        "on_screen_text": ""
+    },
+    {
+        "scene": 2,
+        "title": "Expanding Water",
+        "duration_seconds": 10,
+        "visual": "A container of warm water showing liquid expanding into air bubbles.",
+        "image_prompt": "warm water expanding into air bubbles",
+        "animation": "",
+        "narration": "When the ice cubes get cold enough to freeze, something amazing happens to our water.",
+        "on_screen_text": ""
+    },
+    {
+        "scene": 3,
+        "title": "Ice's Crystal Structure",
+        "duration_seconds": 10,
+        "visual": "A close-up of an ice crystal with a loose pattern compared to a solid structure of liquid water.",
+        "image_prompt": "close up of crystallized ice showing open structure vs tight solid structure of water",
+        "animation": "",
+        "narration": "The ice doesn't freeze into the tight solid structure you might expect. Instead, it forms like a sponge. This is what we mean by 'less dense'.",
+        "on_screen_text": ""
+    },
+    {
+        "scene": 4,
+        "title": "Less Dense Substances Float",
+        "duration_seconds": 10,
+        "visual": "A visualization of liquid water sinking ice cubes in a cup, with an arrow pointing down.",
+        "image_prompt": "liquid water sinking ice cubes with downward arrow",
+        "animation": "",
+        "narration": "Remember that old saying? 'Less dense floats.' Well, if you think about it, this is true for liquids as well. Ice floats on water because it's less dense!",
+        "on_screen_text": ""
+    },
+    {
+        "scene": 5,
+        "title": "Consequences of Sinking Ice",
+        "duration_seconds": 10,
+        "visual": "A scene showing ice sinking and causing a lake to freeze from the bottom.",
+        "image_prompt": "lake with ice sinking through water, freezing from bottom up",
+        "animation": "",
+        "narration": "Now imagine if all this was reversed. What would happen? Lakes and oceans could freeze from the bottom up!",
+        "on_screen_text": ""
+    }
+]

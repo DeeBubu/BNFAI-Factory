@@ -1,0 +1,8 @@
+{
+    "topic": "Why does ice float on water?",
+    "created_at": "2026-07-29 19:58:21",
+    "script_file": "outputs\\scripts\\why_does_ice_float_on_water.txt",
+    "storyboard_file": "outputs\\storyboards\\why_does_ice_float_on_water.json",
+    "audio_folder": "outputs\\audios\\why_does_ice_float_on_water",
+    "image_prompt_file": "outputs\\image_prompts\\why_does_ice_float_on_water.json"
+}

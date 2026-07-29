@@ -1,0 +1,22 @@
+[
+    {
+        "scene": 1,
+        "image_prompt": "room temperature container of liquid water, ice cubes floating on top, highly detailed, realistic lighting, clean background"
+    },
+    {
+        "scene": 2,
+        "image_prompt": "container of warm water with air bubbles expanding into the air, highly detailed, cinematic lighting, clear and vibrant colors"
+    },
+    {
+        "scene": 3,
+        "image_prompt": "close up of crystallized ice showing open structure compared to tight solid structure of liquid water, highly detailed, natural sunlight illumination, clean background"
+    },
+    {
+        "scene": 4,
+        "image_prompt": "liquid water sinking ice cubes with downward arrow on top, highly detailed, soft and warm ambient lighting, clear colors"
+    },
+    {
+        "scene": 5,
+        "image_prompt": "lake scene with ice sinking through water, freezing from bottom up, highly detailed, dramatic sky background, natural sunlight illumination"
+    }
+]

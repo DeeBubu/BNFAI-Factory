@@ -1,0 +1,36 @@
+{
+    "title": "Why does ice float on water?",
+    "category": "Physics",
+    "difficulty": "Beginner",
+
+    "definition": "Ice floats because it is less dense than liquid water.",
+
+    "key_facts": [
+        "Water expands when it freezes.",
+        "Hydrogen bonds create an open crystal structure.",
+        "The crystal structure decreases density.",
+        "Less dense substances float on denser substances."
+    ],
+
+    "interesting_fact": "If ice sank, lakes and oceans could freeze from the bottom upward, making aquatic life much more difficult.",
+
+    "keywords": [
+        "ice",
+        "water",
+        "density",
+        "floating",
+        "science"
+    ],
+
+    "safe_demo": [
+        "Glass of water",
+        "Ice cubes",
+        "Cooking oil comparison"
+    ],
+
+    "references": [
+        "NASA",
+        "National Geographic",
+        "Encyclopaedia Britannica"
+    ]
+}
